@@ -1,0 +1,655 @@
+/* =======================================================
+   RESET
+======================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  background: #faf6f1;
+  color: #4b4038;
+  line-height: 1.9;
+}
+
+/* =======================================================
+   VARIABLES
+======================================================= */
+
+:root {
+  --cream: #faf6f1;
+  --soft-beige: #f4ede5;
+  --paper: #fffdf9;
+
+  --rose: #e8c7cb;
+  --rose-dark: #d8aeb4;
+
+  --gold: #d4b57a;
+  --gold-light: #e6cf9d;
+
+  --text: #4b4038;
+  --muted: #76685f;
+
+  --shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* =======================================================
+   SCROLLBAR
+======================================================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--soft-beige);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 30px;
+}
+
+/* =======================================================
+   PARTICLES
+======================================================= */
+
+#particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  animation: sparkle linear infinite;
+}
+
+@keyframes sparkle {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+/* =======================================================
+   HEARTS
+======================================================= */
+
+.hearts-container {
+  position: fixed;
+  inset: 0;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+.floating-heart {
+  position: absolute;
+
+  color: rgba(216, 174, 180, 0.45);
+
+  animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+  from {
+    transform: translateY(0) scale(0.7);
+
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.8;
+  }
+
+  to {
+    transform: translateY(-120vh) scale(1.4);
+
+    opacity: 0;
+  }
+}
+
+/* =======================================================
+   HERO
+======================================================= */
+
+.hero {
+  min-height: 100vh;
+
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 40px;
+
+  overflow: hidden;
+
+  background: linear-gradient(135deg, #fdfaf7 0%, #f8efea 50%, #f4ebe6 100%);
+}
+
+.hero::before {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  background: url('assets/images/nosotros.jpeg');
+
+  background-size: cover;
+  background-position: center;
+
+  opacity: 0.18;
+
+  transform: scale(1.05);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(circle at center, transparent, rgba(0, 0, 0, 0.1));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+
+  max-width: 850px;
+}
+
+.hero-line {
+  display: block;
+
+  margin-bottom: 25px;
+
+  font-size: 1rem;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: var(--balck);
+
+  animation: fadeUp 1.5s ease;
+}
+
+.typing-title {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(3rem, 8vw, 6rem);
+
+  font-weight: 600;
+
+  line-height: 1.1;
+
+  margin-bottom: 40px;
+
+  color: #433831;
+}
+
+/* =======================================================
+   BUTTONS
+======================================================= */
+
+.primary-btn,
+.music-btn {
+  border: none;
+  cursor: pointer;
+
+  transition: 0.4s;
+
+  font-weight: 600;
+}
+
+.primary-btn {
+  padding: 18px 40px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(135deg, var(--rose), var(--gold-light));
+
+  color: #fff;
+
+  font-size: 1rem;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+}
+
+.music-btn {
+  position: fixed;
+
+  top: 20px;
+  right: 20px;
+
+  z-index: 999;
+
+  padding: 12px 20px;
+
+  border-radius: 999px;
+
+  background: #ffffffdd;
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: var(--shadow);
+}
+
+/* =======================================================
+   SECTIONS
+======================================================= */
+
+.section {
+  padding: 120px 20px;
+}
+
+.container {
+  width: min(1200px, 100%);
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+
+  margin-bottom: 20px;
+}
+
+.section-subtitle {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: auto auto 60px;
+
+  color: var(--muted);
+}
+
+/* =======================================================
+   GALLERY
+======================================================= */
+
+.gallery {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
+
+.gallery-item {
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  background: white;
+
+  box-shadow: var(--shadow);
+
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+
+  min-height: 280px;
+
+  object-fit: cover;
+
+  transition: 1s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* =======================================================
+   MEMORY CARDS
+======================================================= */
+
+.cards-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+}
+
+.memory-card {
+  background: white;
+
+  padding: 35px;
+
+  border-radius: 25px;
+
+  box-shadow: var(--shadow);
+
+  transition: 0.4s;
+}
+
+.memory-card:hover {
+  transform: translateY(-10px);
+}
+
+.memory-date {
+  color: var(--gold);
+
+  font-size: 0.9rem;
+
+  font-weight: 600;
+}
+
+.memory-card h3 {
+  margin: 15px 0;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 2rem;
+}
+
+/* =======================================================
+   LETTER
+======================================================= */
+
+.letter-section {
+  padding: 140px 20px;
+}
+
+.letter-paper {
+  background: var(--paper);
+
+  border-radius: 30px;
+
+  padding: clamp(30px, 6vw, 80px);
+
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+
+  position: relative;
+}
+
+.letter-paper::before {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 30px;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(212, 181, 122, 0.25),
+    inset 0 0 30px rgba(232, 199, 203, 0.15);
+
+  pointer-events: none;
+}
+
+.letter-title {
+  text-align: center;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(3rem, 7vw, 5rem);
+
+  margin-bottom: 50px;
+}
+
+.letter-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.letter-content p {
+  margin-bottom: 28px;
+
+  font-size: 1.12rem;
+}
+
+/* =======================================================
+   FINAL SECTION
+======================================================= */
+
+.final-section {
+  padding: 160px 20px;
+
+  text-align: center;
+}
+
+.final-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(3rem, 7vw, 5rem);
+
+  margin-bottom: 35px;
+}
+
+.divider {
+  width: 120px;
+  height: 2px;
+
+  background: var(--gold);
+
+  margin: 0 auto 40px;
+}
+
+.final-content p {
+  max-width: 700px;
+
+  margin: auto;
+
+  font-size: 1.15rem;
+}
+
+.signature-label {
+  display: block;
+
+  margin-top: 60px;
+
+  color: var(--muted);
+}
+
+.signature-name {
+  margin-top: 12px;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 3rem;
+
+  color: var(--gold);
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+
+footer {
+  text-align: center;
+
+  padding: 50px 20px;
+
+  background: #f1e7de;
+
+  color: #6f6259;
+}
+
+/* =======================================================
+   MODAL
+======================================================= */
+
+.modal {
+  display: none;
+
+  position: fixed;
+
+  z-index: 9999;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+  display: block;
+
+  max-width: 90%;
+  max-height: 85vh;
+
+  margin: auto;
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 20px;
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.close-modal {
+  position: absolute;
+
+  top: 20px;
+  right: 30px;
+
+  color: white;
+
+  font-size: 45px;
+
+  cursor: pointer;
+}
+
+/* =======================================================
+   BACK TO TOP
+======================================================= */
+
+.back-top {
+  position: fixed;
+
+  bottom: 30px;
+  right: 30px;
+
+  width: 55px;
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  background: linear-gradient(135deg, var(--rose), var(--gold));
+
+  color: white;
+
+  font-size: 20px;
+
+  display: none;
+
+  z-index: 999;
+}
+
+/* =======================================================
+   REVEAL
+======================================================= */
+
+.reveal {
+  opacity: 0;
+
+  transform: translateY(60px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* =======================================================
+   ANIMATIONS
+======================================================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =======================================================
+   RESPONSIVE
+======================================================= */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 20px;
+  }
+
+  .letter-content p {
+    font-size: 1rem;
+  }
+
+  .music-btn {
+    top: auto;
+    bottom: 20px;
+
+    right: 20px;
+
+    font-size: 0.9rem;
+  }
+
+  .signature-name {
+    font-size: 2.3rem;
+  }
+
+  .gallery-item img {
+    min-height: 220px;
+  }
+}

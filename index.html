@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Para Ti ❤️</title>
+
+    <meta name="description" content="Una carta que el tiempo nunca logró borrar." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ===================================== -->
+    <!-- PARTICLES -->
+    <!-- ===================================== -->
+
+    <div id="particles"></div>
+
+    <!-- ===================================== -->
+    <!-- HEARTS -->
+    <!-- ===================================== -->
+
+    <div class="hearts-container"></div>
+
+    <!-- ===================================== -->
+    <!-- MUSIC -->
+    <!-- ===================================== -->
+
+    <!--
+        REEMPLAZAR:
+        assets/music/nuestra-cancion.mp3
+
+        Por el nombre real de tu canción.
+    -->
+
+    <audio id="loveSong" loop>
+      <source src="assets/music/nuestra-cancion.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button id="musicBtn" class="music-btn">🎵 Reproducir nuestra canción</button>
+
+    <!-- ===================================== -->
+    <!-- HERO -->
+    <!-- ===================================== -->
+
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="hero-line"> Para alguien que nunca dejó de vivir en mi corazón... </span>
+
+        <h1 class="typing-title">Hay palabras que el tiempo no logra borrar.</h1>
+
+        <button id="readLetterBtn" class="primary-btn">Leer mi carta</button>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- MEMORIES -->
+    <!-- ===================================== -->
+
+    <section id="memories" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Nuestras memorias</h2>
+
+        <p class="section-subtitle reveal">Algunos momentos que siguen viviendo dentro de mí.</p>
+
+        <div class="gallery">
+          <!-- FOTO 1 -->
+          <div class="gallery-item reveal">
+            <!-- REEMPLAZAR FOTO -->
+            <img src="assets/images/1.jpg" alt="Memoria 1" />
+          </div>
+
+          <!-- FOTO 2 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/2.jpg" alt="Memoria 2" />
+          </div>
+
+          <!-- FOTO 3 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/3.jpg" alt="Memoria 3" />
+          </div>
+
+          <!-- FOTO 4 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/4.jpg" alt="Memoria 4" />
+          </div>
+
+          <!-- FOTO 5 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/5.jpg" alt="Memoria 5" />
+          </div>
+
+          <!-- FOTO 6 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/6.jpg" alt="Memoria 6" />
+          </div>
+
+          <!-- FOTO 7 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/7.jpg" alt="Memoria 7" />
+          </div>
+
+          <!-- FOTO 8 -->
+          <div class="gallery-item reveal">
+            <img src="assets/images/8.jpg" alt="Memoria 8" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- THINGS I NEVER FORGOT -->
+    <!-- ===================================== -->
+
+    <section class="section memories-cards">
+      <div class="container">
+        <h2 class="section-title reveal">Las cosas que nunca pude olvidar</h2>
+
+        <div class="cards-grid">
+          <div class="memory-card reveal">
+            <!-- FECHA EDITABLE -->
+            <span class="memory-date"> 22/11/2022 </span>
+
+            <!-- TITULO EDITABLE -->
+            <h3>Cuando te pedi ser mi novia</h3>
+
+            <!-- DESCRIPCION EDITABLE -->
+            <p>
+              Ese día tuve la gran decisión de pedirte que fueras mi novia nunca lo voy a borrar.
+            </p>
+          </div>
+
+          <div class="memory-card reveal">
+            <span class="memory-date"> 22/10/2022 </span>
+
+            <h3>El mejor Octubre de mi vida</h3>
+
+            <p>
+              Fue la primera vez que tuvimos una reunión familiar juntos y fue el mejor momento de
+              mi vida.
+            </p>
+          </div>
+
+          <div class="memory-card reveal">
+            <span class="memory-date"> 22/08/2021 </span>
+
+            <h3>Nuestra primera foto</h3>
+
+            <p>Hay imágenes que el tiempo no logra borrar. Esta es una de ellas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- LETTER -->
+    <!-- ===================================== -->
+
+    <section class="letter-section">
+      <div class="container">
+        <div class="letter-paper reveal">
+          <h2 class="letter-title">Y si lo volvemos a intentar?</h2>
+
+          <div class="letter-content">
+            <p>
+              No sé si algún día vas a abrir este link o lo pierdas en algún lugar, pero necesito
+              decirlo como última cosa antes de tomarte completamente como una amiga.
+            </p>
+
+            <p>
+              La verdad es que nunca dejé de pensar en ti. No importa cuánto tiempo pase, siempre
+              hay algo que me regresa a nosotros. Una canción, una foto, un recuerdo o simplemente
+              el silencio de la noche cuando ya no hay nada que distraiga mi mente.
+            </p>
+
+            <p>
+              Muchos creen que cuando una persona se va, el amor también se va con ella. Pero
+              conmigo no pasó así. Tú te fuiste y yo seguí aquí, entendiendo todo lo que sentía,
+              intentando aprender a vivir con una ausencia que nunca quise aceptar y todo por un
+              error que cometi.
+            </p>
+
+            <p>
+              No quiero volver porque crea que ahora todo sería perfecto. Tampoco porque piense que
+              podemos borrar los errores o fingir que nunca nos hicimos daño. Quiero volver porque
+              después de todo este tiempo sigo sintiendo que lo nuestro merecía una oportunidad
+              diferente pero entiendo que estás con otra persona .
+            </p>
+
+            <p>
+              Me hubiera gustado demostrarte una versión de mí que conociste pero la perdi por la
+              costumbre. Una versión más madura, más consciente de lo que tenía y más capaz de
+              cuidarte. Porque entendí demasiado tarde que cuando alguien ama de verdad, no basta
+              con sentirlo; también hay que demostrarlo.
+            </p>
+
+            <p>
+              Hay noches en las que me quedo pensando en todo lo que perdimos. En las conversaciones
+              que ya no tuvimos, en los abrazos que no llegaron y en todas las historias que se
+              quedaron a medias. Y duele, porque sé que una parte de mí todavía te sigue eligiendo
+              incluso después de todo.
+            </p>
+
+            <p>
+              No sé si tú alguna vez piensas en mí. No sé si alguna vez extrañas algo de lo que
+              vivimos o si ya lograste cerrar esta historia por completo. Pero yo no puedo mentirte:
+              todavía hay días en los que desearía recibir un mensaje tuyo y descubrir que aún queda
+              algo de nosotros.
+            </p>
+
+            <p>
+              Y aunque intento ser fuerte, hay momentos en los que simplemente me gana la tristeza.
+              Porque aceptar que alguien a quien amaste tanto ya no está contigo y está con alguien
+              más. Eso es una de las cosas más difíciles que existen.
+            </p>
+
+            <p>Por eso hoy solo quiero hacerte una pregunta, sin presiones y sin expectativas</p>
+
+            <p><strong>¿Y si todavía no era el final?</strong></p>
+
+            <p>
+              <strong
+                >¿Y si todo lo que vivimos no fue para despedirnos, sino para darnos cuenta de lo
+                que necesitábamos aprender?</strong
+              >
+            </p>
+
+            <p>
+              Porque si aún queda una pequeña posibilidad, por mínima que sea, yo estaría dispuesto
+              a intentarlo una vez más. No desde el orgullo, no desde la costumbre, sino desde el
+              amor que a pesar de todo, sigue ahi.
+            </p>
+
+            <p>Porque hay personas que pasan por tu vida y se convierten en un recuerdo.</p>
+
+            <p>
+              Y luego estás tú la persona que, incluso después de irse y superarme, sigue viviendo
+              en mi corazón. ❤️‍🩹
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- FINAL MESSAGE -->
+    <!-- ===================================== -->
+
+    <section class="final-section">
+      <div class="container">
+        <div class="final-content reveal">
+          <h2>Si algún día decides mirar hacia atrás...</h2>
+
+          <div class="divider"></div>
+
+          <p>Yo seguiré recordando todo aquello que hizo especial nuestra historia.</p>
+
+          <span class="signature-label"> Con cariño, </span>
+
+          <!-- REEMPLAZAR POR TU NOMBRE -->
+          <h3 class="signature-name">El que siempre te va a amar</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- BACK TO TOP -->
+    <!-- ===================================== -->
+
+    <button id="backToTop" class="back-top">↑</button>
+
+    <!-- ===================================== -->
+    <!-- FOOTER -->
+    <!-- ===================================== -->
+
+    <footer>
+      <p>Algunas historias nunca desaparecen. Solo encuentran nuevas formas de permanecer.</p>
+    </footer>
+
+    <!-- ===================================== -->
+    <!-- MODAL -->
+    <!-- ===================================== -->
+
+    <div id="imageModal" class="modal">
+      <span class="close-modal"> &times; </span>
+
+      <img id="modalImage" class="modal-content" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
